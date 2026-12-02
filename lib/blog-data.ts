@@ -108,7 +108,7 @@ const posts: BlogPost[] = [
       "Por qué la sal está en tantos shampoos, qué le hace a un cabello con keratina o tinte, y cuál de los shampoos Nouvie te conviene.",
     category: "capilar",
     publishedAt: "2026-09-29",
-    updatedAt: "2026-11-11",
+    updatedAt: "2026-12-02",
     author: "Equipo Nouvie",
     image: {
       src: "/images/blog/shampoos-sin-sal.webp",
@@ -119,6 +119,25 @@ const posts: BlogPost[] = [
     intro:
       "Si te hiciste keratina o un alisado, seguro te dijeron: «desde ahora, solo shampoo sin sal». Tiene una razón concreta. Y hay un malentendido muy común: un shampoo «sin sal» puede tener sulfatos, y los sulfatos también se llevan el tratamiento y el color.",
     sections: [
+      {
+        id: "despues-de-la-keratina",
+        tocLabel: "Después de la keratina",
+        heading: "¿Qué shampoo sin sal usar después de la keratina?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Después de una keratina o un alisado, el shampoo que uses decide cuánto te dura el tratamiento. La sal reseca la fibra capilar y los sulfatos se llevan un poco de keratina en cada lavado. Por eso el shampoo no debe tener ninguno de los dos.",
+          },
+          {
+            type: "paragraph",
+            text: "Para un cabello con keratina, usa el [Shampoo Fortalecedor](/productos/shampoo-fortalecimiento). Es sin sal y sin sulfatos, y tiene Bio-Keratina hecha de aminoácidos de trigo y soya, que controla el frizz y devuelve el brillo. Si además tienes el cabello tinturado o decolorado y lo sientes reseco, elige el [Shampoo Reparación Intensa](/productos/shampoo-reparacion-intensa), con manteca de karité.",
+          },
+          {
+            type: "paragraph",
+            text: "Para el primer lavado, espera los días que te indicó tu estilista. Desde ahí, lava con agua fría o tibia y una sola aplicación de shampoo. El agua caliente también hace que la keratina dure menos.",
+          },
+        ],
+      },
       {
         id: "que-significa",
         tocLabel: "Qué significa",
