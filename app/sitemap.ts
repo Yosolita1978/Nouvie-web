@@ -2,7 +2,6 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { urlFor } from "@/lib/seo";
 import { indexablePages, blogPages } from "@/lib/site-urls";
-import { getBuildDate } from "@/lib/build-date";
 
 // The sitemap used to submit unprefixed URLs (/productos/<slug>). Those are not
 // pages — they 307-redirect to /es/productos/<slug>. Submitting redirects made
@@ -28,17 +27,15 @@ function languagesFor(href: Href): Record<string, string> {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // The last deploy, not the moment Google reads the sitemap. A date that is
-  // always "now" says every page changed on every crawl, and Google learns to
-  // ignore it.
-  const lastModified = getBuildDate();
-
+  // No lastModified here on purpose. We have no real per-page change date for
+  // these pages, and the deploy date would mark every page as changed on every
+  // push. Google says not to change a page's date unless the content
+  // substantially changed, so a date is sent only where we know it (the blog).
   const pages: MetadataRoute.Sitemap = indexablePages().flatMap((page) => {
     const languages = languagesFor(page.href);
 
     return routing.locales.map((locale) => ({
       url: urlFor(locale, page.href),
-      lastModified,
       changeFrequency: page.changeFrequency,
       priority: page.priority,
       alternates: { languages },

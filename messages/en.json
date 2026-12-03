@@ -786,7 +786,6 @@
     }
   },
   "footer": {
-    "lastUpdated": "Last updated: {date}",
     "credit": "Website created by",
     "rights": "All rights reserved.",
     "viewOnMaps": "View on Google Maps",

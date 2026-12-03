@@ -18,3 +18,7 @@ Chosen over copying reviews by hand, so the rating and count stay current.
 - The reviewer's original text is shown, never a machine translation, also on `/en`.
 - No `Review`/`AggregateRating` schema: Google does not allow self-serving review markup for a business on its own site.
 - If reviews are ever hand-picked later, they must be real Google reviews, copied verbatim, with name, date and a link to the original.
+
+## 2026-12-03 — No deploy date in the footer or sitemap
+
+Google's "Attribution and factuality in Search generative AI features" says not to change a page's date unless the content substantially changed. The deploy date did exactly that: every push re-dated every page in the footer and in the sitemap. Removed `lib/build-date.ts` and `BUILD_DATE`. The sitemap now sends `lastModified` only for the blog, from each post's `publishedAt`/`updatedAt`. Bump a post's `updatedAt` only when its text really changes.
